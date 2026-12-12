@@ -1,0 +1,1 @@
+# **Job:** Marks the `scripts` folder as a package. Empty file.
