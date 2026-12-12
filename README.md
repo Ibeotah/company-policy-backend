@@ -34,7 +34,7 @@ After that run, we:
 - Removed the unused `google-genai`, `openai` and `ollama` Python packages. The service calls Ollama over HTTP with `httpx`.
 - Removed the unused root `main.py` file created by `uv init`.
 - Kept the server address as `0.0.0.0:8000`.
-- Removed the generated raw response file and backup copies. `eval/results.csv` is the graded deliverable.
+- Deleted the backup copies of the graded run. `eval/results.csv` and `eval/raw_responses.json` are kept as the graded run's output.
 
 These changes did not change the search, prompt, Ollama request, citation check, `TOP_K`, or similarity threshold.
 
@@ -77,6 +77,7 @@ Run from the `backend` folder. Each file has one main job.
 | `eval/test_questions.csv` | The 15 test questions.                                                                           |
 | `eval/run_eval.py`        | Sends the 15 questions to the service and writes `results.csv`. Also counts the graded outcomes. |
 | `eval/results.csv`        | The answers from the service, with the outcome and notes we graded by hand.                      |
+| `eval/raw_responses.json` | The exact replies from the service for each question, from the graded run.                       |
 | `tests/`                  | Automatic tests for the chunker, citation check, and fingerprints.                               |
 | `.env.example`            | A list of the settings, with placeholder values only. Safe to share.                             |
 | `.env`                    | Your real settings and keys. Not in Git. You create it yourself.                                 |
